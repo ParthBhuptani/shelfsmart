@@ -7,7 +7,7 @@ A tiny billing & stock app for one shop: manage items, create bills that reduce 
 ## Run it (3 commands)
 
 ```bash
-git clone <this-repo-url> && cd shelfsmart
+git clone https://github.com/ParthBhuptani/shelfsmart.git && cd shelfsmart
 npm install
 npm start          # builds the UI and serves everything on http://localhost:3001
 ```
